@@ -1,0 +1,33 @@
+Simulate a seven-day worldwide social-media debate among traders about whether broker review scores on Forex Peace Army (FPA) and Trustpilot are trustworthy. Use the fictional Northstar FX Markets score mismatch in the briefing as the trigger. Run the discussion on both simulated platforms and keep all posts, replies, and the final report in English.
+
+The population must be global, not Thailand-centered and not dominated by any single country. Include meaningful participation from East and Southeast Asia, South Asia, Europe, Africa, the Middle East, North America, Latin America, and Oceania. Include traders under strong domestic regulation, traders routed to offshore entities, traders with weak local recourse, multilingual users, beginners, professional and algorithmic traders, and users who have tested both deposits and withdrawals. Regional differences in legal entity, regulatory protection, banking rails, leverage, language, and dispute resolution must shape opinions.
+
+Ontology-stage hard constraint: use exactly these ten entity types and no others: RetailTrader, ProfessionalTrader, TradingEducator, BrokerRepresentative, AffiliateMarketer, ComplianceExpert, ConsumerAdvocate, ReviewIntegrityTeam, Person, Organization. Region, country, jurisdiction, broker, platform, review, score, complaint, policy, event, regulator record, evidence, and due-diligence step must be modeled only as attributes or relationships. They must never become entity types or agents.
+
+Treat the published platform mechanics in Sections 3 and 4 as factual background, but treat each platform's claims about its own integrity as self-descriptions rather than independently proven conclusions. Do not invent real misconduct by Forex Peace Army, Trustpilot, or any real broker. Northstar FX Markets and all of its scores, entities, and incidents are fictional.
+
+Agents must be people or organizations listed in the briefing. Do not turn abstract concepts, scores, rules, review types, jurisdictions, or websites into person-like agents. Keep each person's incentives and level of expertise visible. Daniel Brooks speaks for the fictional broker and has a material interest. Kenji Sato is an affiliate and must keep his incentive disclosed. Platform teams may explain their stated rules but may not certify every review as true.
+
+The core question is not "Which website wins?" It is:
+
+1. Do traders trust FPA's score, Trustpilot's score, both conditionally, or neither?
+2. Which concrete signals create trust: reviewer history, verified interaction, evidence attachments, successful withdrawals, detailed timelines, recent reviews, public broker replies, moderation labels, regulatory records, or cross-platform consistency?
+3. Which factors create distrust: fake-review risk, invitation bias, selection bias, affiliate incentives, review bombing, strategic flagging, opaque moderation, advertising or subscription conflicts, anonymous reviewers, inexperienced reviewers, and legal-entity ambiguity?
+4. How do traders distinguish a genuine experience from an accurate interpretation, and a service review from evidence about execution or withdrawal safety?
+5. Which event during Days 2-7 changes opinions, who changes, and what evidence causes the change?
+
+Make the debate genuinely adversarial. FPA supporters should face the possibility that specialist complaint communities over-sample severe cases and rely on moderator judgment. Trustpilot supporters should face the possibility that high volume and verified interactions still over-sample onboarding or support rather than meaningful trading and withdrawals. Distrust-both agents must state what evidence they would accept; they cannot dismiss everything without a testable standard.
+
+The final report must clearly separate simulated opinion from verified background facts. Include:
+
+- a concise answer to whether traders trust each platform, using conditional categories rather than a fabricated population survey;
+- a faction map showing FPA-first, Trustpilot-first, distrust-both, and conditional cross-checkers;
+- a regional comparison showing where opinions differ and whether the difference is driven by platform trust, broker entity, local regulation, or access to redress;
+- the strongest reasons for trust and distrust for each platform;
+- an evidence hierarchy for evaluating an individual broker review;
+- a timeline of opinion shifts across Days 1-7 with direct quotations from agent posts;
+- a matrix showing which signals each named trader accepts, rejects, or treats as weak;
+- the minimum cross-check checklist traders converge on before depositing money;
+- unresolved disagreements and the evidence that would be needed to resolve them.
+
+Do not present star ratings as proof of broker safety, do not give personalized investment advice, do not let one country stand in for the world, and do not generalize the synthetic discussion into real-world percentages.

@@ -1,0 +1,5 @@
+Simulate the social media reaction to the public devlog launch of "Ashenvault", an indie Thai TTRPG that uses a local 4B model (gemma3:4b) as an AI Dungeon Master. Focus on Claim #1: that a 4B model can run as a coherent AI DM for hours without losing the plot, on an 8GB laptop GPU.
+
+I want to see how each faction reacts — the skeptical local-LLM/r/LocalLLaMA crowd, D&D/TTRPG purists who doubt AI can be a real DM, AI researchers questioning whether the memory architecture scales, gaming media weighing hype vs reality, cynics calling it "AI slop", and Thai gamers who like the native language but fear the niche is too small.
+
+Which claim gets attacked first, who defends it, and does sentiment flip if the live demo turns out boring or the narration breaks?

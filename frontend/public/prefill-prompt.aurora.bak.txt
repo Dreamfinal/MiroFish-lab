@@ -1,0 +1,3 @@
+Simulate the first 72 hours of public reaction after Aurora launches its "Social without borders" social network. Context: global users across many time zones (24h activity, NOT China work hours), with extra weight on the Thailand audience.
+
+Show how each faction responds to the launch: which of Aurora's claims gain traction and which spark the most argument, who supports it and who turns against it, and how sentiment shifts over the 72 hours. End with a summary of where opinion lands and which claims look strongest and weakest.
