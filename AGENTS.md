@@ -2,6 +2,10 @@
 
 This repository is the canonical project home for the local MiroFish-Offline lab.
 
+## Permanent Staff binding
+
+In project-first runtimes such as Codex, `/a <staff>` binds the permanent Staff actor **without changing this Project Repo or working directory**. Resolve the canonical Team Repo from `AGENT_TEAM_HOME` when configured, otherwise from `../../Agent-Team` in the standard `Documents/Projects/<project>` layout, then follow `skills/staff-load/SKILL.md` there. `/a` changes Staff only; `/p` changes Project only; both may be given together.
+
 ## Load order
 
 1. Read `CURRENT_STATE.md`.
