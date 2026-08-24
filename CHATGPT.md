@@ -9,8 +9,8 @@ Project instructions template:
 ```text
 BOUND_PROJECT: MiroFish-lab
 DEFAULT_ACTOR: BASE_MODEL
-Canonical Agent-Team: C:\Users\Topkisser\Documents\Agent-Team
-Canonical Project Repo: C:\Users\Topkisser\Documents\Projects\MiroFish-lab
+Canonical Agent-Team: C:\Users\Topkisser\Documents\AI_Workspace\Agent-Team
+Canonical Project Repo: C:\Users\Topkisser\Documents\AI_Workspace\Projects\MiroFish-lab
 
 At each new chat, load this Project Repo's AGENTS.md and CURRENT_STATE.md. Do not preload any permanent Staff SOUL, MEMORY, or SKILLS. Work as the base model unless the current chat explicitly requests /a <staff>; only then load that Staff through Agent-Team/skills/staff-load/SKILL.md while keeping MiroFish-lab bound. Obey this Project's role/authority rules: if the requested task requires a named Staff authority, do not bypass that gate with the base model; load the required Staff before gated work.
 

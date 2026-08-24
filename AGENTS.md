@@ -4,7 +4,7 @@ This repository is the canonical project home for the local MiroFish-Offline lab
 
 ## Optional Staff binding
 
-This Project may be worked by the runtime's `BASE_MODEL` without loading any permanent Staff SOUL/MEMORY/SKILLS, as long as the task does not require a named Staff authority under this Project's rules. When Staff context is useful or required, `/a <staff>` overlays that permanent Staff **without changing this Project Repo or working directory**. Resolve the canonical Team Repo from `AGENT_TEAM_HOME` when configured, otherwise from `../../Agent-Team` in the standard `Documents/Projects/<project>` layout, then follow `skills/staff-load/SKILL.md` there. `/a` changes Staff only; `/p` changes Project only; both may be given together.
+This Project may be worked by the runtime's `BASE_MODEL` without loading any permanent Staff SOUL/MEMORY/SKILLS, as long as the task does not require a named Staff authority under this Project's rules. When Staff context is useful or required, `/a <staff>` overlays that permanent Staff **without changing this Project Repo or working directory**. Resolve the canonical Team Repo from `AGENT_TEAM_HOME` when configured, otherwise from `../../Agent-Team` in the standard `Documents/AI_Workspace/Projects/<project>` layout, then follow `skills/staff-load/SKILL.md` there. `/a` changes Staff only; `/p` changes Project only; both may be given together.
 
 ## Load order
 
